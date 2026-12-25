@@ -1,6 +1,8 @@
 # Ellinston
 
-我在学自动化和机器人。调电机时，我喜欢把目标转速、反馈和控制量画到一起，看看代码和实物从哪一步开始对不上。平时也做一些自己会用的小工具。
+Automation @ Nanjing University
+Robotics · Embedded Systems · AI
+Driven by curiosity. Learning by building.
 
 | 作品 | 可以先看这里 |
 | --- | --- |
